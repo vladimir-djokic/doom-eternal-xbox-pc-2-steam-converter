@@ -1,0 +1,22 @@
+# IDE
+.idea/
+
+# Input and out save dirs
+xbox-pc/GAME-AUTOSAVE0
+xbox-pc/PROFILE
+
+steam/GAME-AUTOSAVE0
+steam/PROFILE
+
+converted-steam/GAME-AUTOSAVE0
+converted-steam/PROFILE
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Temporary files
+*.txt
+!requirements.txt
+
